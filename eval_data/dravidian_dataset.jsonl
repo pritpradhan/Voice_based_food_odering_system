@@ -1,0 +1,415 @@
+{"input": "Eradu paneer pizza order maadi from rest_002", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"paneer pizza\", \"quantity\": 2}"}
+{"input": "Meghana foods la chicken biryani price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"chicken biryani\"}"}
+{"input": "Empire restaurant il veg burger undo?", "output": "{\"intent\": \"search\", \"item\": \"veg burger\", \"restaurant_id\": \"rest_003\"}"}
+{"input": "Ondu Masala Dosa kodi from rest_001 please", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\", \"quantity\": 1}"}
+{"input": "La Pino'z le Margherita Pizza eppadi irukku?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\"}"}
+{"input": "rest_003 ninnu rendu Seekh Kebab order chey", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\", \"quantity\": 2}"}
+{"input": "Ghee roast dosa undo Meghana foods il?", "output": "{\"intent\": \"search\", \"item\": \"Ghee roast dosa\", \"restaurant_id\": \"rest_001\"}"}
+{"input": "Nalaku Butter Naan thogo from Empire", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\", \"quantity\": 4}"}
+{"input": "rest_002 ile Penne Arrabiata price entha?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "Moonu Chicken Shawarma order pannu rest_003 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\", \"quantity\": 3}"}
+{"input": "Andhra Meals Thali enga kidaikkum?", "output": "{\"intent\": \"search\", \"item\": \"Andhra Meals Thali\"}"}
+{"input": "rest_001 inda aidu Chicken Kebab order madi", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\", \"quantity\": 5}"}
+{"input": "Peri Peri Chicken Wings La Pino'z le kedaikuma?", "output": "{\"intent\": \"search\", \"item\": \"Peri Peri Chicken Wings\", \"restaurant_id\": \"rest_002\"}"}
+{"input": "rest_003 le Rumali Roti bele eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "Oru Cheesy Garlic Bread vangu from rest_002", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\", \"quantity\": 1}"}
+{"input": "rest_003 le Butter Naan rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "Rumali Roti sigutta rest_003 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "rest_003 le Rumali Roti rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "rest_003 il Rumali Roti price entha?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "rest_003 il Rumali Roti undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "Chicken Fried Rice bele enu rest_001 alli?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\"}"}
+{"input": "rest_003 alli Seekh Kebab idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\"}"}
+{"input": "rest_002 il Farmhouse Pizza undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\"}"}
+{"input": "rest_002 alli Cheesy Garlic Bread rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "Chicken Fried Rice kittumo rest_001 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\"}"}
+{"input": "rest_001 le irundhu Moonu Chicken Kebab order pannu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\", \"quantity\": 3}"}
+{"input": "Penne Arrabiata kedaikuma rest_002 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "Oru Andhra Meals Thali parcel tharu rest_001 il", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\", \"quantity\": 1}"}
+{"input": "rest_001 il ninnu Naalu Andhra Meals Thali order chey", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\", \"quantity\": 4}"}
+{"input": "Farmhouse Pizza kittumo rest_002 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\"}"}
+{"input": "Eradu Farmhouse Pizza order maadi from rest_002", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\", \"quantity\": 2}"}
+{"input": "rest_001 la Chicken Biryani irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "Oru Chicken Shawarma add pannunga from rest_003", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\", \"quantity\": 1}"}
+{"input": "Moonnu Chicken Kebab venam rest_001 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\", \"quantity\": 3}"}
+{"input": "rest_003 nalli Rumali Roti price eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "Randu Andhra Meals Thali edukkamo rest_001 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\", \"quantity\": 2}"}
+{"input": "rest_003 le Empire Special Biryani rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\"}"}
+{"input": "Chicken Shawarma kittumo rest_003 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\"}"}
+{"input": "rest_001 le irundhu Anju Chicken Kebab order pannu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\", \"quantity\": 5}"}
+{"input": "Eradu Chicken Biryani beku from rest_001", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\", \"quantity\": 2}"}
+{"input": "Empire Special Biryani kedaikuma rest_003 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\"}"}
+{"input": "Ondu Andhra Meals Thali order maadi from rest_001", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\", \"quantity\": 1}"}
+{"input": "rest_002 le irundhu Rendu Veg Crunch Burger order pannu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\", \"quantity\": 2}"}
+{"input": "rest_002 il Cheesy Garlic Bread price entha?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "Ondu Penne Arrabiata kodi rest_002 inda", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\", \"quantity\": 1}"}
+{"input": "rest_001 il Masala Dosa undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\"}"}
+{"input": "rest_003 il ninnu Naalu Butter Naan order chey", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\", \"quantity\": 4}"}
+{"input": "rest_003 nalli Mooru Rumali Roti order madi", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\", \"quantity\": 3}"}
+{"input": "Rumali Roti bele enu rest_003 alli?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "Randu Butter Naan venam rest_003 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\", \"quantity\": 2}"}
+{"input": "Oru Chicken Kebab parcel tharu rest_001 il", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\", \"quantity\": 1}"}
+{"input": "rest_002 ninnu Penne Arrabiata rate ethraya?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "Rumali Roti kittumo rest_003 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "rest_001 il Chicken Kebab undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\"}"}
+{"input": "rest_003 le irundhu Moonu Empire Special Biryani order pannu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\", \"quantity\": 3}"}
+{"input": "rest_003 alli Chicken Shawarma idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\"}"}
+{"input": "Chicken Kebab kedaikuma rest_001 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\"}"}
+{"input": "rest_003 alli Rumali Roti rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "Randu Seekh Kebab venam rest_003 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\", \"quantity\": 2}"}
+{"input": "Chicken Biryani bele enu rest_001 alli?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "rest_003 le Empire Special Biryani rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\"}"}
+{"input": "rest_001 il Chicken Kebab undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\"}"}
+{"input": "rest_002 la Cheesy Garlic Bread price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "rest_002 alli Cheesy Garlic Bread idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "Rumali Roti vila entha rest_003 il?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "rest_003 la Chicken Shawarma price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\"}"}
+{"input": "Oru Rumali Roti parcel tharu rest_003 il", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\", \"quantity\": 1}"}
+{"input": "Butter Naan kittumo rest_003 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "rest_003 il ninnu Oru Butter Naan order chey", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\", \"quantity\": 1}"}
+{"input": "rest_002 nalli Ondu Penne Arrabiata order madi", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\", \"quantity\": 1}"}
+{"input": "Masala Dosa sigutta rest_001 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\"}"}
+{"input": "Ondu Chicken Shawarma order maadi from rest_003", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\", \"quantity\": 1}"}
+{"input": "rest_002 alli Farmhouse Pizza rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\"}"}
+{"input": "Naalu Chicken Kebab edukkamo rest_001 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\", \"quantity\": 4}"}
+{"input": "rest_002 il Penne Arrabiata undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "Penne Arrabiata vila entha rest_002 il?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "Rumali Roti sigutta rest_003 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "rest_002 il ninnu Randu Farmhouse Pizza order chey", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\", \"quantity\": 2}"}
+{"input": "rest_001 alli Chicken Biryani rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "Chicken Biryani kedaikuma rest_001 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "rest_003 nalli Empire Special Biryani price eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\"}"}
+{"input": "rest_003 alli Rumali Roti rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "Naalu Rumali Roti edukkamo rest_003 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\", \"quantity\": 4}"}
+{"input": "Ondu Butter Naan kodi rest_003 inda", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\", \"quantity\": 1}"}
+{"input": "rest_001 alli Chicken Kebab idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\"}"}
+{"input": "rest_001 le irundhu Anju Chicken Fried Rice order pannu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\", \"quantity\": 5}"}
+{"input": "Andhra Meals Thali vila entha rest_001 il?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\"}"}
+{"input": "Peri Peri Chicken Wings evalavu rest_002 le?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Peri Peri Chicken Wings\"}"}
+{"input": "rest_003 il ninnu Anju Empire Special Biryani order chey", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\", \"quantity\": 5}"}
+{"input": "rest_001 nalli Masala Dosa price eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\"}"}
+{"input": "Empire Special Biryani kittumo rest_003 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\"}"}
+{"input": "Ondu Chicken Fried Rice kodi rest_001 inda", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\", \"quantity\": 1}"}
+{"input": "rest_001 alli Andhra Meals Thali rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\"}"}
+{"input": "rest_003 ninnu Butter Naan rate ethraya?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "Chicken Shawarma sigutta rest_003 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\"}"}
+{"input": "Chicken Kebab kittumo rest_001 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\"}"}
+{"input": "Chicken Biryani kittumo rest_001 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "rest_001 alli Chicken Fried Rice idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\"}"}
+{"input": "Seekh Kebab kittumo rest_003 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\"}"}
+{"input": "rest_003 nalli Empire Special Biryani price eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\"}"}
+{"input": "Chicken Biryani kittumo rest_001 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "rest_003 ninnu Butter Naan rate ethraya?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "Butter Naan sigutta rest_003 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "rest_003 alli Butter Naan idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "rest_001 nalli Chicken Biryani price eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "Oru Farmhouse Pizza add pannunga from rest_002", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\", \"quantity\": 1}"}
+{"input": "Chicken Biryani vila entha rest_001 il?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "rest_003 nalli Empire Special Biryani price eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\"}"}
+{"input": "Peri Peri Chicken Wings sigutta rest_002 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Peri Peri Chicken Wings\"}"}
+{"input": "rest_001 il Andhra Meals Thali price entha?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\"}"}
+{"input": "rest_001 la Chicken Biryani price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "Moonu Chicken Biryani venum rest_001 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\", \"quantity\": 3}"}
+{"input": "Cheesy Garlic Bread vila entha rest_002 il?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "Butter Naan sigutta rest_003 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "Naalu Empire Special Biryani edukkamo rest_003 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\", \"quantity\": 4}"}
+{"input": "Peri Peri Chicken Wings kittumo rest_002 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Peri Peri Chicken Wings\"}"}
+{"input": "rest_003 le irundhu Naalu Chicken Shawarma order pannu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\", \"quantity\": 4}"}
+{"input": "Naalu Veg Crunch Burger venam rest_002 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\", \"quantity\": 4}"}
+{"input": "Oru Rumali Roti add pannunga from rest_003", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\", \"quantity\": 1}"}
+{"input": "rest_002 nalli Penne Arrabiata price eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "Empire Special Biryani kedaikuma rest_003 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\"}"}
+{"input": "Ondu Penne Arrabiata kodi rest_002 inda", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\", \"quantity\": 1}"}
+{"input": "rest_001 alli Chicken Kebab idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\"}"}
+{"input": "rest_003 alli Butter Naan rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "Rumali Roti sigutta rest_003 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "rest_002 ninnu Cheesy Garlic Bread rate ethraya?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "Mooru Seekh Kebab beku from rest_003", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\", \"quantity\": 3}"}
+{"input": "rest_002 il Penne Arrabiata undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "rest_002 la Cheesy Garlic Bread irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "rest_003 nalli Butter Naan price eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "Oru Chicken Biryani add pannunga from rest_001", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\", \"quantity\": 1}"}
+{"input": "Randu Rumali Roti edukkamo rest_003 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\", \"quantity\": 2}"}
+{"input": "Naalu Penne Arrabiata venam rest_002 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\", \"quantity\": 4}"}
+{"input": "Empire Special Biryani evalavu rest_003 le?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\"}"}
+{"input": "Chicken Fried Rice sigutta rest_001 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\"}"}
+{"input": "Oru Penne Arrabiata parcel tharu rest_002 il", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\", \"quantity\": 1}"}
+{"input": "rest_003 la Seekh Kebab irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\"}"}
+{"input": "Chicken Shawarma bele enu rest_003 alli?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\"}"}
+{"input": "Mooru Penne Arrabiata order maadi from rest_002", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\", \"quantity\": 3}"}
+{"input": "Seekh Kebab kittumo rest_003 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\"}"}
+{"input": "rest_003 il ninnu Naalu Seekh Kebab order chey", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\", \"quantity\": 4}"}
+{"input": "rest_003 il Chicken Shawarma undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\"}"}
+{"input": "Cheesy Garlic Bread kittumo rest_002 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "rest_003 le Rumali Roti rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "Chicken Shawarma evalavu rest_003 le?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\"}"}
+{"input": "rest_001 ninnu Chicken Biryani rate ethraya?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "rest_002 alli Veg Crunch Burger rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\"}"}
+{"input": "rest_002 ninnu Veg Crunch Burger rate ethraya?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\"}"}
+{"input": "Anju Chicken Kebab venum rest_001 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\", \"quantity\": 5}"}
+{"input": "Aidu Andhra Meals Thali beku from rest_001", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\", \"quantity\": 5}"}
+{"input": "Eradu Chicken Biryani beku from rest_001", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\", \"quantity\": 2}"}
+{"input": "rest_001 il ninnu Moonnu Chicken Fried Rice order chey", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\", \"quantity\": 3}"}
+{"input": "rest_003 ninnu Rumali Roti rate ethraya?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "rest_003 nalli Nalakku Rumali Roti order madi", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\", \"quantity\": 4}"}
+{"input": "rest_002 il ninnu Moonnu Farmhouse Pizza order chey", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\", \"quantity\": 3}"}
+{"input": "Eradu Empire Special Biryani order maadi from rest_003", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\", \"quantity\": 2}"}
+{"input": "rest_002 ninnu Veg Crunch Burger rate ethraya?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\"}"}
+{"input": "Veg Crunch Burger sigutta rest_002 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\"}"}
+{"input": "Chicken Kebab kittumo rest_001 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\"}"}
+{"input": "rest_002 la Veg Crunch Burger irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\"}"}
+{"input": "rest_001 alli Chicken Fried Rice idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\"}"}
+{"input": "rest_003 nalli Aidu Butter Naan order madi", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\", \"quantity\": 5}"}
+{"input": "rest_001 la Chicken Kebab price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\"}"}
+{"input": "Moonu Peri Peri Chicken Wings parcel podunga rest_002 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Peri Peri Chicken Wings\", \"quantity\": 3}"}
+{"input": "rest_001 la Chicken Biryani price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "Oru Chicken Shawarma add pannunga from rest_003", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\", \"quantity\": 1}"}
+{"input": "rest_003 le irundhu Anju Seekh Kebab order pannu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\", \"quantity\": 5}"}
+{"input": "Oru Chicken Kebab venam rest_001 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\", \"quantity\": 1}"}
+{"input": "Andhra Meals Thali kedaikuma rest_001 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\"}"}
+{"input": "rest_001 le Chicken Biryani rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "rest_003 il Empire Special Biryani undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\"}"}
+{"input": "rest_002 la Cheesy Garlic Bread price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "rest_002 le Cheesy Garlic Bread rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "rest_002 il Veg Crunch Burger price entha?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\"}"}
+{"input": "Moonnu Chicken Fried Rice edukkamo rest_001 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\", \"quantity\": 3}"}
+{"input": "rest_003 il ninnu Moonnu Butter Naan order chey", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\", \"quantity\": 3}"}
+{"input": "rest_003 alli Butter Naan idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "rest_001 il ninnu Randu Chicken Biryani order chey", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\", \"quantity\": 2}"}
+{"input": "rest_001 le Chicken Fried Rice rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\"}"}
+{"input": "rest_002 la Cheesy Garlic Bread price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "Anju Chicken Shawarma venum rest_003 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\", \"quantity\": 5}"}
+{"input": "rest_003 alli Rumali Roti rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "rest_002 alli Cheesy Garlic Bread idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "rest_003 la Rumali Roti irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "Rendu Chicken Shawarma parcel podunga rest_003 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\", \"quantity\": 2}"}
+{"input": "Ondu Chicken Biryani beku from rest_001", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\", \"quantity\": 1}"}
+{"input": "rest_001 la Andhra Meals Thali irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\"}"}
+{"input": "rest_002 le Peri Peri Chicken Wings rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Peri Peri Chicken Wings\"}"}
+{"input": "rest_002 le irundhu Anju Cheesy Garlic Bread order pannu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\", \"quantity\": 5}"}
+{"input": "Seekh Kebab sigutta rest_003 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\"}"}
+{"input": "rest_002 nalli Peri Peri Chicken Wings price eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Peri Peri Chicken Wings\"}"}
+{"input": "rest_002 nalli Penne Arrabiata price eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "Aidu Farmhouse Pizza beku from rest_002", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\", \"quantity\": 5}"}
+{"input": "Anju Veg Crunch Burger parcel podunga rest_002 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\", \"quantity\": 5}"}
+{"input": "rest_003 la Butter Naan irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "Oru Veg Crunch Burger add pannunga from rest_002", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\", \"quantity\": 1}"}
+{"input": "Nalakku Masala Dosa order maadi from rest_001", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\", \"quantity\": 4}"}
+{"input": "rest_001 il Chicken Biryani undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "Oru Empire Special Biryani edukkamo rest_003 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\", \"quantity\": 1}"}
+{"input": "rest_003 alli Seekh Kebab idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\"}"}
+{"input": "Empire Special Biryani sigutta rest_003 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\"}"}
+{"input": "Veg Crunch Burger sigutta rest_002 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\"}"}
+{"input": "Oru Chicken Shawarma add pannunga from rest_003", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\", \"quantity\": 1}"}
+{"input": "Naalu Penne Arrabiata parcel podunga rest_002 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\", \"quantity\": 4}"}
+{"input": "Anju Cheesy Garlic Bread venum rest_002 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\", \"quantity\": 5}"}
+{"input": "Oru Seekh Kebab parcel tharu rest_003 il", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\", \"quantity\": 1}"}
+{"input": "Rumali Roti kittumo rest_003 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "rest_002 nalli Veg Crunch Burger price eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\"}"}
+{"input": "Moonnu Chicken Kebab edukkamo rest_001 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\", \"quantity\": 3}"}
+{"input": "Oru Chicken Kebab parcel podunga rest_001 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\", \"quantity\": 1}"}
+{"input": "Aidu Cheesy Garlic Bread beku from rest_002", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\", \"quantity\": 5}"}
+{"input": "Ondu Cheesy Garlic Bread order maadi from rest_002", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\", \"quantity\": 1}"}
+{"input": "rest_002 la Cheesy Garlic Bread irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "rest_003 il Rumali Roti undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "rest_001 le Masala Dosa rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\"}"}
+{"input": "Ondu Veg Crunch Burger kodi rest_002 inda", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\", \"quantity\": 1}"}
+{"input": "Cheesy Garlic Bread kedaikuma rest_002 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "rest_003 alli Rumali Roti idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "Ondu Masala Dosa kodi rest_001 inda", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\", \"quantity\": 1}"}
+{"input": "rest_003 le Butter Naan rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "rest_003 ninnu Seekh Kebab rate ethraya?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\"}"}
+{"input": "rest_002 la Farmhouse Pizza price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\"}"}
+{"input": "Oru Cheesy Garlic Bread add pannunga from rest_002", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\", \"quantity\": 1}"}
+{"input": "Ondu Penne Arrabiata kodi rest_002 inda", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\", \"quantity\": 1}"}
+{"input": "rest_001 alli Chicken Biryani idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "Masala Dosa bele enu rest_001 alli?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\"}"}
+{"input": "Naalu Andhra Meals Thali edukkamo rest_001 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\", \"quantity\": 4}"}
+{"input": "Penne Arrabiata evalavu rest_002 le?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "Oru Seekh Kebab parcel tharu rest_003 il", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\", \"quantity\": 1}"}
+{"input": "rest_003 la Seekh Kebab irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\"}"}
+{"input": "Andhra Meals Thali sigutta rest_001 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\"}"}
+{"input": "Naalu Peri Peri Chicken Wings edukkamo rest_002 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Peri Peri Chicken Wings\", \"quantity\": 4}"}
+{"input": "rest_001 alli Chicken Kebab idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\"}"}
+{"input": "rest_001 la Andhra Meals Thali irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\"}"}
+{"input": "Masala Dosa kittumo rest_001 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\"}"}
+{"input": "Cheesy Garlic Bread kedaikuma rest_002 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "Oru Masala Dosa add pannunga from rest_001", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\", \"quantity\": 1}"}
+{"input": "Ondu Cheesy Garlic Bread order maadi from rest_002", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\", \"quantity\": 1}"}
+{"input": "Veg Crunch Burger sigutta rest_002 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\"}"}
+{"input": "Veg Crunch Burger sigutta rest_002 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\"}"}
+{"input": "Mooru Cheesy Garlic Bread order maadi from rest_002", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\", \"quantity\": 3}"}
+{"input": "rest_003 alli Empire Special Biryani rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\"}"}
+{"input": "Chicken Kebab kedaikuma rest_001 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\"}"}
+{"input": "Naalu Veg Crunch Burger edukkamo rest_002 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\", \"quantity\": 4}"}
+{"input": "Butter Naan evalavu rest_003 le?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "rest_001 il ninnu Naalu Masala Dosa order chey", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\", \"quantity\": 4}"}
+{"input": "rest_001 le Chicken Kebab rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\"}"}
+{"input": "Masala Dosa sigutta rest_001 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\"}"}
+{"input": "rest_001 il Masala Dosa price entha?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\"}"}
+{"input": "Seekh Kebab kittumo rest_003 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\"}"}
+{"input": "rest_001 la Chicken Kebab irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\"}"}
+{"input": "Oru Peri Peri Chicken Wings parcel tharu rest_002 il", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Peri Peri Chicken Wings\", \"quantity\": 1}"}
+{"input": "Chicken Shawarma kittumo rest_003 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\"}"}
+{"input": "rest_001 la Chicken Kebab irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\"}"}
+{"input": "rest_003 la Rumali Roti price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "Butter Naan vila entha rest_003 il?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "Oru Farmhouse Pizza parcel tharu rest_002 il", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\", \"quantity\": 1}"}
+{"input": "Chicken Shawarma kittumo rest_003 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\"}"}
+{"input": "Nalakku Seekh Kebab beku from rest_003", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\", \"quantity\": 4}"}
+{"input": "rest_003 la Chicken Shawarma irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\"}"}
+{"input": "rest_003 la Butter Naan price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "Rumali Roti evalavu rest_003 le?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "Eradu Seekh Kebab order maadi from rest_003", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\", \"quantity\": 2}"}
+{"input": "Andhra Meals Thali bele enu rest_001 alli?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\"}"}
+{"input": "Anju Chicken Shawarma parcel podunga rest_003 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\", \"quantity\": 5}"}
+{"input": "rest_003 alli Butter Naan rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "rest_002 il Peri Peri Chicken Wings undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Peri Peri Chicken Wings\"}"}
+{"input": "Chicken Biryani vila entha rest_001 il?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "Oru Chicken Biryani add pannunga from rest_001", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\", \"quantity\": 1}"}
+{"input": "Rumali Roti kittumo rest_003 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "rest_001 le irundhu Anju Chicken Biryani order pannu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\", \"quantity\": 5}"}
+{"input": "rest_002 alli Penne Arrabiata idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "Anju Rumali Roti edukkamo rest_003 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\", \"quantity\": 5}"}
+{"input": "Oru Chicken Biryani parcel tharu rest_001 il", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\", \"quantity\": 1}"}
+{"input": "Anju Chicken Shawarma venum rest_003 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\", \"quantity\": 5}"}
+{"input": "Ondu Cheesy Garlic Bread beku from rest_002", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\", \"quantity\": 1}"}
+{"input": "Moonnu Seekh Kebab edukkamo rest_003 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\", \"quantity\": 3}"}
+{"input": "rest_002 nalli Ondu Farmhouse Pizza order madi", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\", \"quantity\": 1}"}
+{"input": "rest_002 ninnu Farmhouse Pizza rate ethraya?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\"}"}
+{"input": "rest_001 alli Masala Dosa rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\"}"}
+{"input": "Cheesy Garlic Bread vila entha rest_002 il?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "rest_001 la Chicken Fried Rice irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\"}"}
+{"input": "Cheesy Garlic Bread sigutta rest_002 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "Farmhouse Pizza kittumo rest_002 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\"}"}
+{"input": "rest_003 il Seekh Kebab undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\"}"}
+{"input": "Penne Arrabiata kedaikuma rest_002 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "Chicken Fried Rice sigutta rest_001 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\"}"}
+{"input": "Moonnu Empire Special Biryani edukkamo rest_003 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\", \"quantity\": 3}"}
+{"input": "rest_001 nalli Chicken Fried Rice price eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\"}"}
+{"input": "Nalakku Veg Crunch Burger order maadi from rest_002", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\", \"quantity\": 4}"}
+{"input": "rest_001 il Masala Dosa undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\"}"}
+{"input": "rest_002 il Cheesy Garlic Bread price entha?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "rest_001 le Chicken Fried Rice rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\"}"}
+{"input": "Oru Veg Crunch Burger venum rest_002 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\", \"quantity\": 1}"}
+{"input": "rest_001 alli Chicken Biryani idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "Naalu Farmhouse Pizza venam rest_002 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\", \"quantity\": 4}"}
+{"input": "rest_002 ninnu Penne Arrabiata rate ethraya?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "rest_003 alli Seekh Kebab rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\"}"}
+{"input": "Cheesy Garlic Bread evalavu rest_002 le?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "Chicken Biryani bele enu rest_001 alli?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "Naalu Butter Naan edukkamo rest_003 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\", \"quantity\": 4}"}
+{"input": "rest_001 il Masala Dosa undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\"}"}
+{"input": "rest_001 la Chicken Fried Rice price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\"}"}
+{"input": "rest_003 la Seekh Kebab price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\"}"}
+{"input": "rest_003 le irundhu Anju Chicken Shawarma order pannu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\", \"quantity\": 5}"}
+{"input": "Rumali Roti kedaikuma rest_003 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "rest_001 il Masala Dosa undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\"}"}
+{"input": "rest_003 le Rumali Roti rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "Masala Dosa sigutta rest_001 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\"}"}
+{"input": "Penne Arrabiata sigutta rest_002 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "rest_001 alli Chicken Biryani idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "Nalakku Masala Dosa order maadi from rest_001", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\", \"quantity\": 4}"}
+{"input": "Penne Arrabiata kedaikuma rest_002 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "Farmhouse Pizza bele enu rest_002 alli?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\"}"}
+{"input": "Farmhouse Pizza evalavu rest_002 le?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\"}"}
+{"input": "rest_001 alli Chicken Biryani idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "rest_001 il Chicken Biryani undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "rest_001 il Chicken Kebab undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\"}"}
+{"input": "Oru Andhra Meals Thali parcel tharu rest_001 il", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\", \"quantity\": 1}"}
+{"input": "Moonu Farmhouse Pizza parcel podunga rest_002 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\", \"quantity\": 3}"}
+{"input": "rest_001 alli Masala Dosa rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\"}"}
+{"input": "Butter Naan kittumo rest_003 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "rest_002 nalli Penne Arrabiata price eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "rest_002 alli Peri Peri Chicken Wings rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Peri Peri Chicken Wings\"}"}
+{"input": "Moonu Veg Crunch Burger parcel podunga rest_002 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\", \"quantity\": 3}"}
+{"input": "rest_001 la Chicken Biryani price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "rest_003 la Rumali Roti irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "Farmhouse Pizza kedaikuma rest_002 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\"}"}
+{"input": "rest_003 il Butter Naan undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "Ondu Seekh Kebab kodi rest_003 inda", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\", \"quantity\": 1}"}
+{"input": "Chicken Biryani evalavu rest_001 le?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "rest_002 nalli Ondu Farmhouse Pizza order madi", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\", \"quantity\": 1}"}
+{"input": "Veg Crunch Burger evalavu rest_002 le?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\"}"}
+{"input": "rest_002 le irundhu Oru Farmhouse Pizza order pannu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\", \"quantity\": 1}"}
+{"input": "Aidu Empire Special Biryani beku from rest_003", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\", \"quantity\": 5}"}
+{"input": "Oru Empire Special Biryani add pannunga from rest_003", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\", \"quantity\": 1}"}
+{"input": "Cheesy Garlic Bread kedaikuma rest_002 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "Empire Special Biryani kittumo rest_003 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\"}"}
+{"input": "rest_002 la Farmhouse Pizza price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\"}"}
+{"input": "rest_002 nalli Eradu Peri Peri Chicken Wings order madi", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Peri Peri Chicken Wings\", \"quantity\": 2}"}
+{"input": "Penne Arrabiata kedaikuma rest_002 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "Ondu Andhra Meals Thali kodi rest_001 inda", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\", \"quantity\": 1}"}
+{"input": "rest_001 le Masala Dosa rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\"}"}
+{"input": "Mooru Chicken Kebab beku from rest_001", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\", \"quantity\": 3}"}
+{"input": "rest_001 il Chicken Fried Rice undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\"}"}
+{"input": "rest_002 alli Peri Peri Chicken Wings idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Peri Peri Chicken Wings\"}"}
+{"input": "Ondu Rumali Roti kodi rest_003 inda", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\", \"quantity\": 1}"}
+{"input": "Oru Butter Naan venam rest_003 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\", \"quantity\": 1}"}
+{"input": "rest_003 ninnu Butter Naan rate ethraya?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "Naalu Rumali Roti edukkamo rest_003 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\", \"quantity\": 4}"}
+{"input": "rest_002 alli Peri Peri Chicken Wings idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Peri Peri Chicken Wings\"}"}
+{"input": "rest_001 la Chicken Biryani irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "Chicken Fried Rice sigutta rest_001 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\"}"}
+{"input": "Veg Crunch Burger bele enu rest_002 alli?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\"}"}
+{"input": "rest_003 alli Chicken Shawarma idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\"}"}
+{"input": "rest_001 alli Chicken Biryani rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "rest_003 ninnu Butter Naan rate ethraya?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "rest_001 le Chicken Biryani rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "rest_001 le irundhu Naalu Chicken Kebab order pannu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\", \"quantity\": 4}"}
+{"input": "Masala Dosa kittumo rest_001 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\"}"}
+{"input": "Penne Arrabiata kedaikuma rest_002 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "rest_001 le irundhu Oru Andhra Meals Thali order pannu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\", \"quantity\": 1}"}
+{"input": "Penne Arrabiata bele enu rest_002 alli?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\"}"}
+{"input": "rest_001 alli Andhra Meals Thali rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\"}"}
+{"input": "rest_003 il Chicken Shawarma price entha?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\"}"}
+{"input": "Naalu Peri Peri Chicken Wings venum rest_002 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Peri Peri Chicken Wings\", \"quantity\": 4}"}
+{"input": "Chicken Shawarma evalavu rest_003 le?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\"}"}
+{"input": "rest_001 alli Chicken Biryani idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "Oru Penne Arrabiata add pannunga from rest_002", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\", \"quantity\": 1}"}
+{"input": "Oru Chicken Shawarma parcel tharu rest_003 il", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\", \"quantity\": 1}"}
+{"input": "Empire Special Biryani kedaikuma rest_003 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\"}"}
+{"input": "Chicken Biryani vila entha rest_001 il?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "Ondu Penne Arrabiata kodi rest_002 inda", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Penne Arrabiata\", \"quantity\": 1}"}
+{"input": "rest_002 alli Veg Crunch Burger rate eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\"}"}
+{"input": "rest_001 il Chicken Fried Rice price entha?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\"}"}
+{"input": "rest_001 ninnu Andhra Meals Thali rate ethraya?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\"}"}
+{"input": "rest_001 la Chicken Kebab irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\"}"}
+{"input": "rest_003 nalli Rumali Roti price eshtu?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "rest_003 la Seekh Kebab irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\"}"}
+{"input": "Rendu Peri Peri Chicken Wings venum rest_002 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Peri Peri Chicken Wings\", \"quantity\": 2}"}
+{"input": "Rumali Roti sigutta rest_003 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "Chicken Fried Rice kittumo rest_001 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\"}"}
+{"input": "rest_002 le irundhu Rendu Cheesy Garlic Bread order pannu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\", \"quantity\": 2}"}
+{"input": "Veg Crunch Burger evalavu rest_002 le?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\"}"}
+{"input": "Empire Special Biryani vila entha rest_003 il?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\"}"}
+{"input": "rest_002 alli Cheesy Garlic Bread idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "Andhra Meals Thali sigutta rest_001 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\"}"}
+{"input": "rest_002 le irundhu Rendu Veg Crunch Burger order pannu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\", \"quantity\": 2}"}
+{"input": "rest_001 la Andhra Meals Thali irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\"}"}
+{"input": "rest_001 alli Chicken Fried Rice idya?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Fried Rice\"}"}
+{"input": "Farmhouse Pizza sigutta rest_002 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\"}"}
+{"input": "Rumali Roti sigutta rest_003 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "rest_003 la Rumali Roti price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "Mooru Veg Crunch Burger order maadi from rest_002", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_002\", \"item\": \"Veg Crunch Burger\", \"quantity\": 3}"}
+{"input": "rest_003 le Empire Special Biryani rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\"}"}
+{"input": "Nalakku Rumali Roti order maadi from rest_003", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\", \"quantity\": 4}"}
+{"input": "rest_002 la Farmhouse Pizza price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_002\", \"item\": \"Farmhouse Pizza\"}"}
+{"input": "rest_003 la Rumali Roti price evvalo?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "Moonu Chicken Biryani parcel podunga rest_001 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\", \"quantity\": 3}"}
+{"input": "Chicken Kebab sigutta rest_001 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Kebab\"}"}
+{"input": "Naalu Empire Special Biryani parcel podunga rest_003 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\", \"quantity\": 4}"}
+{"input": "Naalu Chicken Shawarma parcel podunga rest_003 la", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Chicken Shawarma\", \"quantity\": 4}"}
+{"input": "rest_003 le Seekh Kebab rate enna?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\"}"}
+{"input": "Cheesy Garlic Bread kedaikuma rest_002 le?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Cheesy Garlic Bread\"}"}
+{"input": "rest_003 nalli Aidu Empire Special Biryani order madi", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\", \"quantity\": 5}"}
+{"input": "Rumali Roti kittumo rest_003 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Rumali Roti\"}"}
+{"input": "Randu Butter Naan venam rest_003 ninnu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\", \"quantity\": 2}"}
+{"input": "rest_001 ninnu Andhra Meals Thali rate ethraya?", "output": "{\"intent\": \"get_price\", \"restaurant_id\": \"rest_001\", \"item\": \"Andhra Meals Thali\"}"}
+{"input": "Seekh Kebab sigutta rest_003 nalli?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\"}"}
+{"input": "rest_002 la Peri Peri Chicken Wings irukka?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_002\", \"item\": \"Peri Peri Chicken Wings\"}"}
+{"input": "rest_003 le irundhu Rendu Empire Special Biryani order pannu", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Empire Special Biryani\", \"quantity\": 2}"}
+{"input": "rest_001 il Chicken Biryani undo?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Chicken Biryani\"}"}
+{"input": "Butter Naan kittumo rest_003 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_003\", \"item\": \"Butter Naan\"}"}
+{"input": "Eradu Seekh Kebab beku from rest_003", "output": "{\"intent\": \"place_order\", \"restaurant_id\": \"rest_003\", \"item\": \"Seekh Kebab\", \"quantity\": 2}"}
+{"input": "Masala Dosa kittumo rest_001 il?", "output": "{\"intent\": \"search\", \"restaurant_id\": \"rest_001\", \"item\": \"Masala Dosa\"}"}

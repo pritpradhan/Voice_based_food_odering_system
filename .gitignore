@@ -1,0 +1,34 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Model weights, checkpoints & GGUF exports (host on Hugging Face Hub instead)
+outputs/
+.agents/skills/dravidian-order-translator/lora_model/
+.agents/skills/dravidian-order-translator/gguf_model/
+.agents/skills/dravidian-order-translator/gguf_model_gguf/
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# Unsloth auto-generated caches
+unsloth_compiled_cache/
+eval_data/unsloth_compiled_cache/
+
+# Python artifacts & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Gradio & OS clutter
+.gradio/
+.DS_Store
+Thumbs.db
